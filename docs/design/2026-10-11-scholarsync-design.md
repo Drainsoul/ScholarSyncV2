@@ -1108,7 +1108,7 @@ aware (`USE_TZ=True`, `TIME_ZONE="Asia/Manila"`).
   first, so one always stays active; an upload to a switched-off requirement answers 404.
 - **ASVS (M12):** `docs/security/asvs-l2.md` reviews OWASP ASVS 5.0.0 Level 1 and 2, with evidence per requirement;
   open gaps are listed there and in the project's known issues.
-- **Dependencies:** `pip-audit` (on `uv export`) and `npm audit` in CI; Dependabot.
+- **Dependencies:** `pip-audit` (on `uv export`) and `npm audit` in CI.
 - **RA 10173 (Data Privacy Act):**
   - a privacy notice and a consent record;
   - collect only what eligibility needs;

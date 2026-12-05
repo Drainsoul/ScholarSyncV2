@@ -111,12 +111,11 @@ def test_signed_in_account_pages_offer_sign_out(client: Any, vite_build: Any) ->
 
 
 def test_dependencies_are_watched() -> None:
-    """V15.2.1: Dependabot watches every ecosystem, and the audits also run on a schedule."""
-    dependabot = (ROOT / ".github" / "dependabot.yml").read_text(encoding="utf-8")
-    for ecosystem in ("uv", "npm", "github-actions", "docker"):
-        assert f'package-ecosystem: "{ecosystem}"' in dependabot, ecosystem
+    """V15.2.1: dependency audits run on a weekly schedule in CI."""
     workflow = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
     assert "schedule:" in workflow and "cron:" in workflow
+    assert "pip-audit" in workflow
+    assert "npm audit" in workflow
 
 
 @pytest.mark.parametrize(
