@@ -244,7 +244,7 @@ def test_office_empty_day_dialog(page: Page, live_server, vite_build, console_er
     log_in(page, live_server.url, _office().email, "/office/")
     today = timezone.localdate()
     page.locator("#office-calendar").get_by_role(
-        "link", name=f"{today.day} {today:%B %Y}, no items"
+        "link", name=f"{today.day} {today:%B %Y}, no items", exact=True
     ).click()
     dialog = page.get_by_role("dialog", name=_day_name(today))
     expect(dialog.get_by_text("Nothing on this day.")).to_be_visible()
