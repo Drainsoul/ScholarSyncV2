@@ -14,8 +14,7 @@ You will get an answer as soon as the maintainer can give one. This is a one-per
 response time. Please allow a reasonable period to fix the problem before you share it publicly.
 
 ## Fix targets
-Once a report is confirmed, or a dependency advisory affects code that runs (Dependabot and the weekly CI audit
-watch them):
+Once a report is confirmed, or a dependency advisory affects code that runs (the weekly CI audit watches them):
 - **critical:** a fix on `main` within 7 days;
 - **high:** within 30 days;
 - **anything else:** with the next release.
