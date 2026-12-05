@@ -23,7 +23,6 @@ template follow this guide.
   ```
   On the website, search `ISS# in:title` in Issues or `PR# in:title` in Pull requests. If two people take the same
   number, the later one renames.
-- Dependabot pull requests keep their own titles and are exempt from this format.
 
 ## Linking
 - **Every pull request names the issue it fixes, or `none`.** Write the link with GitHub's number, so it links and
